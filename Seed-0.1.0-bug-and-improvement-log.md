@@ -6,6 +6,6 @@
 * `seed run` with image name that doesn't exists spits out verbose error. We could probably just indicate image could not be found locally.
 * `seed run` with exit status matching a defined error code within `interface.errors` should print out the title and / or associated description matched.
 * `seed search` returns an archaic error when registry fails to respond. It should indicate connection failed.
-~~* `seed search` fails on querying an unprotected Docker Distribution Registry (v2.6.2) with error: `Get /v2/_catalog?last=some-algo&n=100: unsupported protocol scheme ""`~~ Fixed while working on container yard issue
+* ~~`seed search` fails on querying an unprotected Docker Distribution Registry (v2.6.2) with error: `Get /v2/_catalog?last=some-algo&n=100: unsupported protocol scheme ""`~~ Fixed while working on container yard issue
 * `seed publish` doesn't include `-d` and `in` flags on the Usage line of help. The packaging and algorithm flags are also not up-to-date.
 * `seed publish` claims that an image name conflict exists when the registry cannot be contacted.
