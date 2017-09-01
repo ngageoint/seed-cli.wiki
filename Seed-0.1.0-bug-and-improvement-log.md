@@ -1,6 +1,6 @@
 * ~Update the help doc to tab over the description for init when running `seed` without arguments~
 * ~Add output when running `seed init` to indicate something has been done. Currently it appears like a no-op.~
-* `seed init` generates a example with `system` type error code. This is not a valid type anymore.
+* ~`seed init` generates a example with `system` type error code. This is not a valid type anymore.~
 * `seed run` with 1 argument will no-op without indicating missing `-in` flag. 
 * `seed run` help indicates -o flag is required. It should be shown in brackets (`[-o OUTPUT_DIRECTORY]`)
 * `seed run` with image name that doesn't exists spits out verbose error. We could probably just indicate image could not be found locally.
